@@ -1,0 +1,28 @@
+#EXTM3U
+#KODIPROP:inputstream.adaptive.manifest_type=m3u8
+#EXTINF:-1 tvg-name="Metro TV" group-title="TV LOKAL",Metro TV
+https://op-group1-swiftservehd-1.dens.tv/h/h12/02.m3u8
+#KODIPROP:inputstream.adaptive.manifest_type=m3u8
+#EXTINF:-1 tvg-name="MD TV" group-title="TV LOKAL",MD TV
+https://op-group1-swiftservehd-1.dens.tv/h/h223/01.m3u8
+#KODIPROP:inputstream.adaptive.manifest_type=m3u8
+#EXTINF:-1 tvg-name="R TV" group-title="TV LOKAL",R TV
+https://op-group1-swiftservehd-1.dens.tv/h/h10/02.m3u8
+#KODIPROP:inputstream.adaptive.manifest_type=m3u8
+#EXTINF:-1 tvg-name="JAK TV" group-title="TV LOKAL",JAK TV
+https://op-group1-swiftservesd-1.dens.tv/s/s123/S4/mnf.m3u8
+#KODIPROP:inputstream.adaptive.manifest_type=m3u8
+#EXTINF:-1 tvg-name="TRANS TV" group-title="TV LOKAL",TRANS TV
+https://video.detik.com/transtv/smil:transtv.smil/chunklist_w1517923700_b744100_sleng.m3u8
+#KODIPROP:inputstream.adaptive.manifest_type=m3u8
+#EXTINF:-1 tvg-name="CNN" group-title="TV LOKAL",CNN
+https://live.cnnindonesia.com/livecnn/smil:cnntv.smil/chunklist_w2083820729_b384000_sleng.m3u8
+#KODIPROP:inputstream.adaptive.manifest_type=m3u8
+#EXTINF:-1 tvg-name="TVRI Sport" group-title="TV LOKAL",TVRI Sport
+https://op-group1-swiftservesd-1.dens.tv/s/s107/02.m3u8
+#KODIPROP:inputstream.adaptive.manifest_type=m3u8
+#EXTINF:-1 tvg-name="TRANS7" group-title="TV LOKAL",TRANS7
+https://video.detik.com/trans7/smil:trans7.smil/chunklist_w810898327_b744100_sleng.m3u8
+#KODIPROP:inputstream.adaptive.manifest_type=m3u8
+#EXTINF:-1 tvg-name="TVone" group-title="TV LOKAL",TVone
+https://www.youtube-nocookie.com/youtubei/v1/player/heartbeat?alt=json
